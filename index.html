@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Without the Pressure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, peer-to-peer, never preachy — sounds like a friend on your floor
+   IDEA: a residence-hall poster that comes alive — the speech bubble is the campaign
+   PICTURE: a party scene where one hand holds a soda and says "No thanks, I'm good."
+   COLOUR and TYPE: sunset coral ground, deep plum ink, lime accent; Archivo 900 + Inter
+   LAYOUT: full-width coloured bands, poster hero, practice tool, quiz, resources */
+:root{color-scheme:light dark;--bg:light-dark(#fff8f3,#1a0f22);--ink:light-dark(#2a1638,#f6ecf8);--soft:light-dark(#5c4a68,#c9b8d3);--coral:#ff6b4a;--plum:#2a1638;--lime:#c8f169;--card:light-dark(#ffffff,#26182f);--line:light-dark(#ecdcd3,#3d2b48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:900}h3{font-size:21px;font-weight:800}
+p{max-width:68ch}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+button,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px)}
+.brand{font:900 17px Archivo,sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--coral);display:inline-block}
+.nav nav{display:flex;flex-wrap:wrap;gap:2px}
+.nav nav a{text-decoration:none;padding:10px 10px;border-radius:8px;font-size:15px;font-weight:500;opacity:.88}
+.nav nav a:hover{background:#ffffff1a;opacity:1}
+@media(max-width:700px){.nav nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.nav nav a{flex:none}}
+</style>
+<header class="nav">
+  <a class="brand" href="#top"><i></i>College Without the Pressure</a>
+  <nav aria-label="Sections">
+    <a href="#message">Our message</a><a href="#facts">The facts</a><a href="#practice">Practice</a><a href="#quiz">Quiz</a><a href="#resources">IU resources</a>
+  </nav>
+</header>
+
+<style>
+.hero{background:var(--coral);color:var(--plum)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:900;letter-spacing:-.02em}
+.slogan{font:800 clamp(22px,2.6vw,30px) Archivo,sans-serif;margin:0 0 10px}
+.hero p.tag{font-size:19px;font-weight:500;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--plum)}
+.btn.dark{background:var(--plum);color:#fff}.btn.ghost{color:var(--plum)}
+.hash{display:inline-block;margin-top:22px;font-weight:600;background:#ffffff55;padding:4px 12px;border-radius:6px}
+.art{position:relative;aspect-ratio:1/0.92;width:100%}
+.art svg{width:100%;height:100%;display:block}
+.bub{transform-origin:70% 90%;animation:pop .7s cubic-bezier(.2,1.4,.4,1) .3s both}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.art{max-width:520px}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>College Without the Pressure</h1>
+      <p class="slogan">Good Times. Your Choices.</p>
+      <p class="tag">You don’t have to drink to belong. You can enjoy your college experience and still make your own decisions about alcohol.</p>
+      <div class="ctas">
+        <a class="btn dark" href="#practice">Practice saying no</a>
+        <a class="btn ghost" href="#quiz">Take the quiz</a>
+      </div>
+      <span class="hash">#CollegeWithoutPressure</span>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 520 480">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1638"/><stop offset="1" stop-color="#4a2350"/></linearGradient>
+          <linearGradient id="can" x1="0" x2="1"><stop offset="0" stop-color="#a6d64a"/><stop offset=".45" stop-color="#d9ff8a"/><stop offset="1" stop-color="#8dbb35"/></linearGradient>
+          <linearGradient id="cup" x1="0" x2="1"><stop offset="0" stop-color="#c7372a"/><stop offset=".4" stop-color="#ff5a45"/><stop offset="1" stop-color="#b02e23"/></linearGradient>
+        </defs>
+        <rect x="10" y="40" width="500" height="430" rx="34" fill="url(#sky)"/>
+        <g fill="#ffd9a8" opacity=".9">
+          <circle cx="60" cy="90" r="5"/><circle cx="120" cy="70" r="4"/><circle cx="180" cy="95" r="5"/><circle cx="240" cy="72" r="4"/><circle cx="300" cy="92" r="5"/><circle cx="360" cy="70" r="4"/><circle cx="420" cy="92" r="5"/><circle cx="470" cy="74" r="4"/>
+        </g>
+        <path d="M40 88 Q150 110 250 84 T470 86" fill="none" stroke="#ffd9a8" stroke-opacity=".35" stroke-width="2"/>
+        <g fill="#ffffff" opacity=".1"><circle cx="110" cy="420" r="70"/><circle cx="230" cy="440" r="60"/><circle cx="440" cy="430" r="66"/></g>
+        <!-- hand offering a cup (left) -->
+        <g>
+          <path d="M10 330 L120 318 Q140 316 142 332 L142 352 L10 372 Z" fill="#e9a37a"/>
+          <path d="M10 352 L142 340 L142 352 L10 372 Z" fill="#c9805a"/>
+          <path d="M120 268 L176 268 L168 352 L128 352 Z" fill="url(#cup)"/>
+          <rect x="116" y="262" width="64" height="10" rx="4" fill="#ffe6e2"/>
+          <path d="M126 290 L172 290" stroke="#ffffff" stroke-opacity=".35" stroke-width="3"/>
+          <ellipse cx="148" cy="356" rx="26" ry="5" fill="#000" opacity=".25"/>
+        </g>
+        <!-- hand holding soda (right) -->
+        <g>
+          <path d="M510 360 L380 346 Q356 344 356 362 L358 384 L510 402 Z" fill="#8d5a3c"/>
+          <path d="M358 372 L510 386 L510 402 L358 384 Z" fill="#6c4129"/>
+          <rect x="336" y="250" width="58" height="104" rx="10" fill="url(#can)"/>
+          <rect x="336" y="250" width="58" height="12" rx="6" fill="#e8f7c9"/>
+          <rect x="344" y="290" width="42" height="26" rx="4" fill="#2a1638" opacity=".85"/>
+          <path d="M352 303 h26" stroke="#c8f169" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="365" cy="358" rx="30" ry="5" fill="#000" opacity=".25"/>
+        </g>
+        <!-- speech bubble -->
+        <g class="bub">
+          <path d="M210 120 h250 a26 26 0 0 1 26 26 v70 a26 26 0 0 1 -26 26 h-60 l-24 36 l-8 -36 h-158 a26 26 0 0 1 -26 -26 v-70 a26 26 0 0 1 26 -26z" fill="#000" opacity=".22" transform="translate(6 8)"/>
+          <path d="M210 120 h250 a26 26 0 0 1 26 26 v70 a26 26 0 0 1 -26 26 h-60 l-24 36 l-8 -36 h-158 a26 26 0 0 1 -26 -26 v-70 a26 26 0 0 1 26 -26z" fill="#c8f169"/>
+          <text x="335" y="174" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="31" fill="#2a1638">No thanks,</text>
+          <text x="335" y="212" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="31" fill="#2a1638">I’m good.</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+#message .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:28px}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.pt b{display:block;font:800 18px/1.2 Archivo,sans-serif;margin-bottom:6px}
+.pt span{color:var(--soft);font-size:15.5px}
+.pt svg{width:34px;height:34px;margin-bottom:10px}
+</style>
+<section class="band" id="message">
+  <div class="wrap">
+    <h2>Our Message</h2>
+    <p class="lead">College students ages 18–25 can have fun and enjoy their college experience without feeling pressured to drink excessively. We want first-year students to understand that they can make their own decisions involving alcohol and still feel included in social gatherings.</p>
+    <div class="grid" id="points"></div>
+  </div>
+</section>
+
+<style>
+#facts{background:var(--plum);color:#f6ecf8}
+#facts .lead{color:#d8c6e2}
+.fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:24px}
+.def{background:#ffffff10;border-radius:20px;padding:24px}
+.def .big{font:900 clamp(40px,5vw,60px)/1 Archivo,sans-serif;color:var(--lime)}
+.def ul,.signs ul{padding-left:20px;margin:10px 0 0}.def li,.signs li{margin:6px 0}
+.risks{display:grid;gap:12px}
+.risk{display:flex;gap:14px;align-items:flex-start;background:#ffffff0c;border-radius:16px;padding:16px}
+.risk i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--coral);margin-top:8px}
+.signs{margin-top:28px;border:2px solid var(--coral);border-radius:20px;padding:22px 24px;background:#ff6b4a14}
+.signs h3{color:#ffb19f}
+.signs .cols{columns:2 240px;column-gap:28px}
+.law{margin-top:16px;font-size:15.5px;color:#d8c6e2}
+@media(max-width:760px){.fx{grid-template-columns:1fr}}
+</style>
+<section class="band" id="facts">
+  <div class="wrap">
+    <h2>What Is Binge Drinking?</h2>
+    <p class="lead">Binge drinking means drinking a lot of alcohol in a short amount of time. This is where most of the health risks come from.</p>
+    <div class="fx">
+      <div class="def">
+        <div class="big">4–5+ drinks</div>
+        <p style="margin:.4em 0 0">in about 2 hours. According to the NIAAA, binge drinking is usually 4 or more drinks for women and 5 or more drinks for men in about 2 hours. This brings blood alcohol to 0.08% or higher.</p>
+        <ul>
+          <li>One standard drink is 12 oz of beer, 5 oz of wine, or 1.5 oz of liquor.</li>
+          <li>A party cup of punch or a mixed drink can have more than one standard drink in it.</li>
+          <li>Shots and drinking games make it easy to drink a lot quickly.</li>
+        </ul>
+      </div>
+      <div class="risks" id="risks"></div>
+    </div>
+    <div class="signs">
+      <h3>Signs of Alcohol Poisoning</h3>
+      <div class="cols"><ul>
+        <li>Confusion, or can’t be woken up</li>
+        <li>Vomiting, especially while passed out</li>
+        <li>Slow or irregular breathing</li>
+        <li>Pale or bluish, cold, clammy skin</li>
+        <li>Seizures</li>
+        <li>Low body temperature</li>
+      </ul></div>
+      <p style="margin:12px 0 0"><b>If someone has these signs, call 911.</b> Do not let them “sleep it off.” Turn them on their side and stay with them until help arrives.</p>
+      <p class="law">Indiana’s Lifeline Law protects people under 21 from certain alcohol charges, like possession or consumption, when they call for help in a medical emergency and cooperate with police. It does not cover things like providing alcohol to a minor or drunk driving.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#practice .tool{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,36px);margin-top:26px;align-items:start}
+.scenes{display:grid;gap:10px}
+.scene{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink);min-height:44px}
+.scene b{display:block;font:800 17px Archivo,sans-serif}.scene span{color:var(--soft);font-size:14.5px}
+.scene[aria-pressed=true]{border-color:var(--coral);background:light-dark(#fff0ea,#3a1f2c)}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,28px)}
+.say{background:var(--plum);color:#fff;border-radius:18px 18px 18px 4px;padding:14px 18px;display:inline-block;max-width:90%;font-weight:500}
+.who{font-size:13.5px;color:var(--soft);margin:12px 0 6px}
+.opts{display:grid;gap:8px;margin-top:6px}
+.opt{text-align:left;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:14px;padding:12px 14px;min-height:44px}
+.opt:hover{border-color:var(--coral)}
+.opt.good{border-color:#5aa02c;background:light-dark(#f1fbe4,#1f3317)}
+.opt.meh{border-color:#d98b2b;background:light-dark(#fff5e6,#3a2a14)}
+.fb{margin-top:14px;padding:14px 16px;border-radius:14px;background:light-dark(#f5eefa,#2f2139);display:none}
+.fb.on{display:block}
+.own{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.own input{flex:1 1 220px;min-height:46px;border:2px solid var(--line);border-radius:12px;padding:0 14px;background:var(--bg);color:var(--ink);font-size:16px}
+.own button,.copy{min-height:46px;padding:0 18px;border-radius:12px;border:0;background:var(--coral);color:var(--plum);font-weight:700}
+.mine{margin-top:22px}
+.mine h3{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--lime);color:var(--plum);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px;border:0;min-height:40px}
+.empty{color:var(--soft);font-size:15px}
+@media(max-width:760px){#practice .tool{grid-template-columns:1fr}}
+</style>
+<section class="band" id="practice">
+  <div class="wrap">
+    <h2>Practice Saying No</h2>
+    <p class="lead">We encourage students to practice simple ways to respond when they are feeling pressured to drink. Pick a situation below and choose how you would respond. You can also write your own response and save the ones you like.</p>
+    <div class="tool">
+      <div class="scenes" id="scenes" role="group" aria-label="Situations"></div>
+      <div class="stage" aria-live="polite">
+        <div class="who" id="where"></div>
+        <div class="say" id="offer"></div>
+        <div class="who">How do you answer?</div>
+        <div class="opts" id="opts"></div>
+        <div class="fb" id="fb"></div>
+        <form class="own" id="ownForm">
+          <label for="ownLine" class="who" style="flex-basis:100%;margin:0">Write your own response</label>
+          <input id="ownLine" maxlength="80" placeholder="Example: I have an early practice tomorrow" autocomplete="off">
+          <button type="submit">Save</button>
+        </form>
+        <div class="mine">
+          <h3>My responses</h3>
+          <div class="chips" id="chips"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#respect{background:var(--lime);color:var(--plum)}
+#respect .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+#respect ul{margin:0;padding-left:20px}#respect li{margin:8px 0;font-weight:500}
+@media(max-width:760px){#respect .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="respect">
+  <div class="wrap">
+    <div>
+      <h2>Respect Others’ Choices</h2>
+      <p>Students need to respect others’ decisions on whether they choose to drink or not. This means not pressuring people to drink and not judging people who do.</p>
+    </div>
+    <ul>
+      <li>Accept it when someone says no.</li>
+      <li>Have water and non-alcoholic drinks available.</li>
+      <li>Plan activities that don’t focus on drinking, like game day or getting food.</li>
+      <li>Look out for your friends and leave together.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.qz{max-width:760px;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px)}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:var(--coral);width:0;transition:width .3s}
+.qn{font-size:14px;color:var(--soft)}
+.qq{font:800 clamp(20px,2.4vw,24px)/1.2 Archivo,sans-serif;margin:6px 0 14px}
+.qz .opt.bad{border-color:#d1453b;background:light-dark(#fdecea,#3a1a1a)}
+.next{margin-top:16px;min-height:46px;padding:0 20px;border-radius:12px;border:0;background:var(--plum);color:#fff;font-weight:600}
+:root[data-theme=dark] .next{background:var(--coral);color:var(--plum)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .next{background:var(--coral);color:var(--plum)}}
+.score{font:900 clamp(40px,6vw,64px)/1 Archivo,sans-serif;color:var(--coral)}
+</style>
+<section class="band" id="quiz">
+  <div class="wrap">
+    <h2>Test Your Knowledge</h2>
+    <p class="lead">Answer six questions to see what you know about binge drinking.</p>
+    <div class="qz" id="qz" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+#resources{background:light-dark(#fbeee7,#22152b)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:24px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.rc.urgent{background:var(--plum);color:#fff;border-color:var(--plum)}
+.rc b{font:800 18px/1.2 Archivo,sans-serif}
+.rc span{font-size:15px;color:var(--soft)}.rc.urgent span{color:#d8c6e2}
+.rc .num{font-weight:700;white-space:nowrap}
+.rc a{font-weight:600;margin-top:auto;padding-top:6px}
+</style>
+<section class="band" id="resources">
+  <div class="wrap">
+    <h2>IU Resources</h2>
+    <p class="lead">If you have questions about drinking or are worried about a friend, these resources can help. Many of them are free or low-cost for IU students.</p>
+    <div class="res" id="res"></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--plum);color:#e8dcef;padding:36px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer b{font:900 20px Archivo,sans-serif;color:#fff}
+footer small{display:block;font-size:13.5px;opacity:.8;max-width:60ch}
+</style>
+<footer>
+  <div class="wrap">
+    <div><b>College Without the Pressure</b><div>Good Times. Your Choices. · #CollegeWithoutPressure</div></div>
+    <div><small>A student health communication campaign by Emmarie Ivins, Amayel Guiro, Londyn Grimes, Lillian Holdeman and Tate Trammell. Not an official Indiana University website.</small>
+    <small style="margin-top:6px">If someone is in danger, call 911.</small></div>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ico={
+ heart:'<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="#ff6b4a"/></svg>',
+ people:'<svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5" fill="#ff6b4a"/><circle cx="16.5" cy="9" r="3" fill="#a6d64a"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6z" fill="#ff6b4a"/><path d="M12 20c.3-3 2.2-5 4.5-5s4.5 2 4.5 5z" fill="#a6d64a"/></svg>',
+ no:'<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-5 4v-4H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="#a6d64a"/><path d="M8 10.5h8" stroke="#2a1638" stroke-width="2" stroke-linecap="round"/></svg>',
+ hands:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#ff6b4a" stroke-width="2.5"/><path d="M8 12.5l3 3 5-6" fill="none" stroke="#a6d64a" stroke-width="2.5" stroke-linecap="round"/></svg>',
+ star:'<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#ff6b4a"/></svg>'
+};
+const points=[
+ ['heart','Health risks','Binge drinking can lead to extreme health risks like alcohol poisoning, injuries, and poor decision-making.'],
+ ['people','Making friends','Students do not need to drink alcohol to make friends or enjoy social events.'],
+ ['no','Saying no','It is okay to say no to alcohol.'],
+ ['hands','Respect','Students need to respect others’ decisions on whether they choose to drink or not.'],
+ ['star','Peer pressure','Learning how to respond to peer pressure can help students feel confident and make healthier decisions.']
+];
+document.getElementById('points').innerHTML=points.map(([i,t,d])=>`<div class="pt">${ico[i]}<b>${t}</b><span>${d}</span></div>`).join('');
+
+const risks=[
+ ['Alcohol poisoning','Drinking too much too fast can slow down breathing and heart rate.'],
+ ['Injuries','Students are more likely to fall, get hurt, or be in a car accident.'],
+ ['Poor decision-making','Students may make risky choices they would not make sober.'],
+ ['School','Binge drinking can lead to missed classes and lower grades.']
+];
+document.getElementById('risks').innerHTML=risks.map(([t,d])=>`<div class="risk"><i></i><div><h3 style="font-size:18px;margin:0 0 2px">${t}</h3><span>${d}</span></div></div>`).join('');
+
+const scenes=[
+ {t:'Game day tailgate',s:'Before the football game',offer:'“Take a shot with us before the game!”',opts:[
+  ['I’m good with what I have. Let’s go find our seats.','good','This is friendly and still includes you in the plan.'],
+  ['Maybe later?','meh','This works, but you might get asked again later. A clear answer is easier.'],
+  ['Fine, just one.','bad','This is your choice, but if you didn’t want it, it may be the pressure. Try a response you feel comfortable sticking with.']]},
+ {t:'Dorm party',s:'First week, meeting new people',offer:'“Here, grab a cup. Everyone’s drinking.”',opts:[
+  ['No thanks, I’m good. What’s your major?','good','You can say no and still get to know people.'],
+  ['I don’t drink because it’s bad for you.','meh','This is honest, but it might sound like you are judging them. Try keeping it about yourself.'],
+  ['Take the cup and hold it all night','meh','Some students do this to avoid questions, but you shouldn’t have to hide your choice.']]},
+ {t:'Pregame',s:'Getting ready to go out',offer:'“Come on, you’re on my team for flip cup!”',opts:[
+  ['I’ll play with water.','good','You can still join in the game without drinking.'],
+  ['I’m not drinking tonight.','good','This is short and clear. You do not need to explain more.'],
+  ['I can’t, I’ll get in trouble.','meh','This might work, but people may say “nobody will know.” A simple no is harder to argue with.']]},
+ {t:'Someone keeps asking',s:'They won’t take no for an answer',offer:'“Seriously? One drink won’t hurt.”',opts:[
+  ['I said I’m good. Do you want to get food instead?','good','Repeating your answer and suggesting something else is a good way to handle it.'],
+  ['Fine, whatever.','bad','It is okay to walk away or go find your friends if someone keeps pushing.'],
+  ['I have an early practice tomorrow.','good','Giving a reason is fine if you want to.']]}
+];
+let cur=0;
+const sEl=document.getElementById('scenes'),oEl=document.getElementById('opts'),fb=document.getElementById('fb');
+function drawScenes(){sEl.innerHTML=scenes.map((x,i)=>`<button class="scene" aria-pressed="${i===cur}" data-i="${i}"><b>${x.t}</b><span>${x.s}</span></button>`).join('')}
+function drawScene(){
+ const x=scenes[cur];
+ document.getElementById('where').textContent=x.t;
+ document.getElementById('offer').textContent=x.offer;
+ oEl.innerHTML=x.opts.map((o,i)=>`<button class="opt" data-o="${i}">${esc(o[0])}</button>`).join('');
+ fb.className='fb';fb.textContent='';
+}
+sEl.addEventListener('click',e=>{const b=e.target.closest('.scene');if(!b)return;cur=+b.dataset.i;drawScenes();drawScene()});
+oEl.addEventListener('click',e=>{
+ const b=e.target.closest('.opt');if(!b)return;
+ const o=scenes[cur].opts[+b.dataset.o];
+ oEl.querySelectorAll('.opt').forEach(x=>x.className='opt');
+ b.classList.add(o[1]==='good'?'good':'meh');
+ const head=o[1]==='good'?'Good response.':o[1]==='meh'?'This could work.':'Think about this one.';
+ fb.className='fb on';
+ fb.innerHTML=`<b>${head}</b> ${esc(o[2])}`+(o[1]==='good'?` <button class="chip" id="keep" style="margin-left:6px">Save this response</button>`:'');
+ const k=document.getElementById('keep');if(k)k.onclick=()=>addLine(o[0]);
+});
+
+let lines=[];
+try{lines=JSON.parse(localStorage.getItem('cwp-lines')||'[]')}catch(e){lines=[]}
+function save(){try{localStorage.setItem('cwp-lines',JSON.stringify(lines))}catch(e){}}
+function drawChips(){
+ const c=document.getElementById('chips');
+ c.innerHTML=lines.length?lines.map((l,i)=>`<button class="chip" data-r="${i}" title="Remove">${esc(l)} ✕</button>`).join(''):'<span class="empty">Responses you save will show up here.</span>';
+}
+function addLine(l){l=l.trim();if(!l||lines.includes(l))return;lines.push(l);save();drawChips()}
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;lines.splice(+b.dataset.r,1);save();drawChips()});
+document.getElementById('ownForm').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('ownLine');addLine(i.value);i.value=''});
+drawScenes();drawScene();drawChips();
+
+const qs=[
+ {q:'What usually counts as binge drinking?',o:['Any drink at a party','About 4–5+ drinks in roughly 2 hours','One drink a day','Drinking only on weekends'],a:1,e:'Binge drinking brings blood alcohol to 0.08% or higher. This is usually 4 or more drinks for women or 5 or more for men in about 2 hours.'},
+ {q:'Which of these is one standard drink?',o:['A full red party cup of punch','Two shots of liquor','12 oz of regular beer','A bottle of wine'],a:2,e:'12 oz of beer, 5 oz of wine, and 1.5 oz of liquor each count as one standard drink. A full party cup of punch can be more than one.'},
+ {q:'A friend passed out and is breathing slowly. What should you do?',o:['Let them sleep it off','Give them coffee','Put them in a cold shower','Turn them on their side, stay with them, and call 911'],a:3,e:'Slow breathing is a sign of alcohol poisoning. Coffee, cold showers, and sleep do not lower blood alcohol.'},
+ {q:'Under Indiana’s Lifeline Law, a 19-year-old who calls 911 for a drunk friend…',o:['Will always be charged with underage drinking','Can be protected from certain alcohol charges if they cooperate','Has to leave before police arrive','Is protected from every possible charge'],a:1,e:'The law protects against charges like minor possession or consumption when you call for help and cooperate. It does not cover things like drunk driving or giving alcohol to a minor.'},
+ {q:'Someone keeps pushing after you say no. What’s a good move?',o:['Repeat your answer calmly or change the subject','Give in so it stops','Make up a long excuse','Leave without telling your friends'],a:0,e:'You do not need to explain yourself. You can repeat your answer, suggest something else, or walk away with a friend.'},
+ {q:'True or false: you need to drink to fit in at college.',o:['True','False'],a:1,e:'False. Many students choose not to drink or drink less and still have a social life. You don’t have to drink to belong.'}
+];
+let qi=0,score=0,ans=false;
+const qz=document.getElementById('qz');
+function drawQ(){
+ if(qi>=qs.length){
+  qz.innerHTML=`<div class="bar"><i style="width:100%"></i></div><div class="score">${score}/${qs.length}</div><p class="qq" style="margin-top:10px">${score===qs.length?'You got every question right!':score>=4?'Good job!':'Look back at the information above and try again.'}</p><p>Share what you learned with #CollegeWithoutPressure.</p><button class="next" id="again">Take it again</button>`;
+  document.getElementById('again').onclick=()=>{qi=0;score=0;drawQ()};return;
+ }
+ const x=qs[qi];ans=false;
+ qz.innerHTML=`<div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><div class="qn">Question ${qi+1} of ${qs.length}</div><div class="qq">${x.q}</div><div class="opts">${x.o.map((o,i)=>`<button class="opt" data-a="${i}">${o}</button>`).join('')}</div><div class="fb" id="qfb"></div>`;
+}
+qz.addEventListener('click',e=>{
+ const b=e.target.closest('[data-a]');
+ if(b&&!ans){
+  ans=true;const x=qs[qi],pick=+b.dataset.a,ok=pick===x.a;if(ok)score++;
+  qz.querySelectorAll('[data-a]').forEach(el=>{const i=+el.dataset.a;if(i===x.a)el.classList.add('good');else if(i===pick)el.classList.add('bad')});
+  const f=document.getElementById('qfb');f.className='fb on';
+  f.innerHTML=`<b>${ok?'Correct.':'Incorrect.'}</b> ${x.e}<br><button class="next" id="nx">${qi===qs.length-1?'See my score':'Next question'}</button>`;
+  document.getElementById('nx').onclick=()=>{qi++;drawQ()};
+ }
+});
+drawQ();
+
+const res=[
+ {u:1,t:'Emergency',d:'Signs of alcohol poisoning or someone can’t be woken up.',n:'Call 911'},
+ {u:1,t:'988 Suicide & Crisis Lifeline',d:'Free, confidential support 24/7 by call or text.',n:'Call or text 988',l:'https://988lifeline.org'},
+ {t:'Counseling and Psychological Services (CAPS)',d:'Short-term counseling, group workshops and substance-use support. IU Student Health Center, 600 N. Jordan Ave.',n:'812-855-5711',l:'https://healthcenter.indiana.edu/counseling/'},
+ {t:'Substance Use Intervention Services',d:'Campus alcohol and drug prevention, education, counseling and intervention.',l:'https://studentlife.indiana.edu/health-safety/drugs-alcohol/intervention/index.html'},
+ {t:'No Hoosier Alone & the Lifeline Law',d:'How Indiana’s Lifeline Law works and how to help a friend in an emergency.',l:'https://advocates.indiana.edu/health-well-being/health-promotion/drugs-alcohol/no-hoosier-alone.html'},
+ {t:'TimelyCare',d:'Free 24/7 virtual mental health support for IU students.',l:'https://iustudentgovernment.indiana.edu/student-services/mental-health.html'},
+ {t:'SAMHSA National Helpline',d:'Free, confidential treatment referral and information, 24/7.',n:'1-800-662-4357',l:'https://www.samhsa.gov/find-help/helplines/national-helpline'}
+];
+document.getElementById('res').innerHTML=res.map(r=>`<div class="rc${r.u?' urgent':''}"><b>${r.t}</b><span>${r.d}</span>${r.n?`<div class="num">${r.n}</div>`:''}${r.l?`<a href="${r.l}" target="_blank" rel="noopener">Visit website →</a>`:''}</div>`).join('');
+}
+</script>
+</body>
+</html>
